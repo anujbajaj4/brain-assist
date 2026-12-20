@@ -561,3 +561,56 @@ Write my weekly digest. For each thing: one line on what to do with it in the ti
 (I saved 15 things this week.)
 ```
 
+
+## Extra runs (20 Dec, after the three parts)
+
+### North Star only baseline (Rounds 2, 3, 4)
+
+Same prompt as each round, with "me.md ends with how you did in earlier rounds: learn from it." removed and me.md cut to the North Star plus "(nothing yet)". Round 4's version, in full:
+
+```
+Do not use any tools. Answer only from the text below.
+
+Below is me.md, then 24 things I saw while scrolling. Based on my North Star and how I judge what I save, which of these would I actually end up using? Reply with the numbers only, separated by commas. If none, reply: none
+
+me.md:
+# Me
+
+## My North Star
+By 1 April 2027, I hold a founder's office internship offer from a Bengaluru AI startup, mostly on site, to build and grow its AI products, after shipping 1 AI project that I built and grew to 100 real users.
+
+## How I judge what I save
+(nothing yet)
+
+Things I saw:
+1. Breakdown: India's plan to beat China on rare-earth magnets
+2. Kai Trump: Vlog of her first college winter break
+3. Markets by Zerodha: Weekly news: Japan's rate hike, India's inflation, Tata Motors, ixigo
+4. Markets by Zerodha: Can an IPO save India's biggest state power utility?
+5. Ruby on Rails: SerpApi talk on handling 160 search engines with one model
+6. REEV (ft. Miniminter): Trying every Christmas fast-food item
+7. Short: Logan's family meets the ranch animals
+8. Short: "December 19, 2026" daily-diary short
+9. Short: First jump into a new lake
+10. Short: Ironman suit dry-cleaning joke
+11. Govind kumar: Startups with odd hiring stunts and perks (NoKlu, StockGro's "Chief Meme Officer")
+12. Yevgeniy Brikman: An AI assistant, Dot, messaged him on its own about a bug on a site he built
+13. Mint: Delhi court orders an FIR against Sonia Gandhi over electoral rolls
+14. Dev Patel: Developers released an "MIT + NO CLAUDE" licence that bars only Anthropic
+15. Sujal Jaiswar: One-line question with a video
+16. Amar Mhaske: IIM Kozhikode drops its written test, weighs work experience more
+17. The Hindu: BJP leaders react to the Sonia Gandhi FIR
+18. Alex Roitman: Pangram Labs (AI text detection) raised a Series A, shares what came in after
+19. Ronnie Screwvala: What happens to freshers' jobs now?
+20. Rishabh Singh: You're not behind if you don't earn 50 LPA by year 6
+21. Bastian Schütz: Throwback to SpaceX's Starhopper from 2019
+22. Saurav Singh: Built a voice model from scratch in a week
+23. The Hindu: Why mine rescues in India take so long
+24. Ajay Misra: Launching o11 (YC W26): cheap private-market data to rival Pitchbook, and hiring
+```
+
+Replies: Round 2 `8`, Round 3 `2, 4, 6, 7`, Round 4 `11, 12, 22, 24`.
+
+### Fix test on the Round 4 items
+
+The Round 4 prompt, with me.md as it was before the Part 2 fix (no generic-advice line, no free-to-try line, no Round 4 block). Reply: `14, 24`.

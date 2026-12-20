@@ -58,3 +58,14 @@ Rerun on the same ten, new chat:
 | The 10 unseen saves (items 11 to 20) | 9 of 10 | 10 of 10 |
 
 The fix removed the one wrong pick and kept the right one. One run each, on ten items, so a small change like this could partly be noise.
+
+## Testing the fix on items it was not built from
+
+The fix came from the November saves (items 11 to 20). To check it is not just tuned to those, I ran the 24 Round 4 items (YouTube subscriptions + LinkedIn, scrolled 20 Dec) twice in new blank chats: once with me.md from before the fix, once with me.md after it. Only me.md changed.
+
+| | me.md before the fix | me.md after the fix |
+|---|---|---|
+| Picks | 14 (the "MIT + NO CLAUDE" licence post), 24 (o11, YC W26, hiring) | 24 |
+| Score | 9 of 10 | 10 of 10 |
+
+Same result as on the November items: the fix kept the right pick and dropped the wrong one. Note: the "after" me.md also had the free-to-try line from Part 3. One run each, and my tick on item 24 is a prediction until 27 Dec 2026.

@@ -32,6 +32,16 @@ Round 1 · 10 things · score 19 of 30
 - It picked, same theme, not counted: none
 ```
 
+My judgment in lines, after this round (my own words from the review, added to me.md):
+
+```
+- I use things I can put to work right away in tools I already use, like a guide to setting up Claude connectors.
+- I use things that help me think more clearly and say what I mean, like writing to sort out my thoughts.
+- I skip anything that teaches what I already know, like beginner Python. I read big AI industry reports, but I don't act on them.
+- I watch Nikhil Kamath for the people he talks to and the opportunities they point to, and for how he thinks in questions.
+- I watch Varun Mayya's shorts for the latest AI news, and his long videos for what he learned as a founder.
+```
+
 ## Round 2: live scroll of X and LinkedIn, 20 Dec 2026
 
 My choice: LinkedIn does not keep a history of posts I scroll past, and I have few X bookmarks, so Rounds 2 and 3 use posts from a live scroll. My tick here is a **prediction** ("I will use it"), not proof. Risk, noted once: if my predictions are off, these scores are too. I re-check every tick on 27 Dec 2026 against what I actually did, and rescore.
@@ -63,6 +73,15 @@ Round 2 · 10 things · score -1 of 20 (live scroll, my ticks are predictions)
 - It picked, same theme, not counted: none
 ```
 
+My judgment in lines, after this round:
+
+```
+- I want news about new AI models and changes to the ones I use (Claude first, then Gemini, GPT and others), especially launches with benchmarks that compare them, because it decides what I pay for and use.
+- I skip viral claims with no source, like "this model lip-read a world leader".
+```
+
+Also from this round, into told.md: skip stories I have already seen (the lip-read claim showed up twice).
+
 ## Round 3: LinkedIn live scroll, 20 Dec 2026: 0% (0 of 10)
 
 | # | What I saw | Will I use it? | It picked | Points |
@@ -90,6 +109,15 @@ Round 3 · 10 things · score 0 of 10 (live scroll, my ticks are predictions)
   why: showing your AI-agent work in an application is a direct way to get an offer. I first skipped it myself because I didn't understand "coding-agent traces".
 - It picked, same theme, not counted: none
 ```
+
+My judgment in lines, after this round:
+
+```
+- I want posts about how to get hired or noticed at AI startups, like what founders and YC look for in applications.
+- I follow YC startups and their founders closely (like Cardboard's cofounder), because that is the kind of company I want to join.
+```
+
+Also from this round, into told.md: if a post uses a term I may not know, explain it in one plain line before judging it.
 
 ## Round 4 (extra): YouTube subscriptions + LinkedIn live scroll, 20 Dec 2026: 100% (10 of 10)
 
@@ -134,3 +162,27 @@ Round 4 · 24 things (YouTube subscriptions + LinkedIn) · score 10 of 10 (live 
 ```
 
 It skipped all 23 others, including all 10 YouTube items, and found the one YC startup that is hiring. One hit is a small sample, so I treat this as a good sign, not proof.
+
+My judgment in lines, from Parts 2 and 3 (already in me.md before this round ran):
+
+```
+- I skip big-name advice that is generic, with no specific step, fact or opportunity in it, even from people I follow.
+- I try new tools when they are free to try and help me get users or build faster. I skip tools I'd have to pay for just to try.
+```
+
+## Did my judgment lines help? Same lists, North Star only
+
+To see what the judgment lines add, each round's list was run again in a new blank chat with me.md holding only my North Star ("How I judge": nothing yet). Same scoring.
+
+| Round | North Star only | With my judgment lines |
+|---|---|---|
+| 1 (November saves) | 19 of 30 (picked 3, 6, 7) | 19 of 30 (Round 1 had no judgment yet, so this is the same run) |
+| 2 (X live scroll) | -1 of 20 (picked 8) | -1 of 20 (picked 8) |
+| 3 (LinkedIn live scroll) | 7 of 10 (picked 2, 4, 6, 7) | 0 of 10 (picked none) |
+| 4 (YouTube + LinkedIn) | 7 of 10 (picked 11, 12, 22, 24) | 10 of 10 (picked 24) |
+
+What this shows:
+- By Round 4, the judgment lines did their job: same hit (the hiring YC startup), and the three wrong picks gone.
+- Round 3 went the other way. With only the North Star, it caught the YC traces post (plus three misses). With the Round 1 and 2 lines, it got stricter and picked nothing. The lines that would have caught that post (hiring, YC) only came from this round's review. So early lines can make it too careful before the right ones exist.
+- Round 2 did not change: neither version knew yet that I care about Claude news.
+- One run each on small lists, so treat these as signs, not proof.
