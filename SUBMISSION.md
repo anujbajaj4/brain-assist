@@ -1,5 +1,7 @@
 # Assignment 2: Signal from noise (my second brain)
 
+Repo with every file: https://github.com/anujbajaj4/brain-assist
+
 ## The numbers
 
 - Round 1 (November saves): 19 of 30, 63%. Round 2 (live X scroll): -1 of 20. Round 3 (live LinkedIn scroll): 0 of 10, it missed the one post I will use.
